@@ -6,19 +6,21 @@ Final-year **Electrical Engineering** student at Prince Sattam Bin Abdulaziz Uni
 - 🚁 Built firmware and autonomous-navigation logic for a drone flight controller (STM32 + NVIDIA Jetson) during industry training, continued as a sponsored senior project
 - 🎓 Looking for engineering roles and graduate research positions in telecommunications, RF, and embedded systems
 
-## Projects
+## Featured projects
 
 | Project | Area | Tools |
 | --- | --- | --- |
-| Validity-Aware mmWave Radar for Pilgrim Zones | Radar / Research | FMCW/TDM-MIMO, analytical modeling |
-| Dual-Band Metasurface Perfect Absorber | RF & Microwave | CST Studio Suite |
-| Microstrip Transmission Line Substrate Study | RF & Microwave | CST Studio Suite |
-| Drone Flight Controller | Embedded / Control | STM32, C, NVIDIA Jetson, KiCad, dSPACE |
-| Face Recognition, Tracking & Emotion Analysis | Computer Vision | Python, OpenCV, Raspberry Pi |
-| Echo Cancellation | Signal Processing | MATLAB |
-| Real-Time Sensor Data Acquisition | Embedded | ESP32, MATLAB |
-| Residential Electrical Design | Power / Electrical | AutoCAD |
-| Power System Analysis | Power Systems | MATLAB/Simulink |
+| [Dual-Band Metasurface Perfect Absorber](https://github.com/mohammed-anwar-ee/metasurface-perfect-absorber) | RF & Microwave | CST Studio Suite |
+| [Microstrip Line Substrate Study](https://github.com/mohammed-anwar-ee/microstrip-line-substrate-study) | RF & Microwave | CST Studio Suite |
+| [ESP32-CAM Live Object Detection](https://github.com/mohammed-anwar-ee/esp32-cam-object-detection) | Embedded / Vision | ESP32, C++, Roboflow |
+| [EV Route Planner](https://github.com/mohammed-anwar-ee/ev-route-planner) | Software / Mobility | Python, Folium, OSRM |
+
+## Other work
+
+- **Validity-aware mmWave radar for pilgrim zones** (research, Hajj Conference 2026): FMCW/TDM-MIMO, analytical modeling
+- **Drone flight controller** (industry, Four Axis): STM32, C, NVIDIA Jetson, KiCad, MATLAB/Simulink HIL
+- **Face recognition, tracking & emotion analysis**: Python, OpenCV, Raspberry Pi
+- **Power systems & electrical design**: MATLAB/Simulink, AutoCAD
 
 ## Skills
 
