@@ -9,6 +9,8 @@ Final-year **Electrical Engineering** student at Prince Sattam Bin Abdulaziz Uni
 - 🎓 Looking for engineering roles and graduate research positions in telecommunications, RF, and embedded systems
 
 
+🌐 **Portfolio (projects with photos):** https://claude.ai/artifact/LDreCAvgVmmA17V2wB8Nv2
+
 ## Featured projects
 
 
@@ -40,5 +42,5 @@ Final-year **Electrical Engineering** student at Prince Sattam Bin Abdulaziz Uni
 ## Contact
 
 
-📧 xalwalix@gmail.com · 📍 Riyadh, Saudi Arabia
+📧 xalwalix@gmail.com · 🌐 [Portfolio](https://claude.ai/artifact/LDreCAvgVmmA17V2wB8Nv2) · 📍 Riyadh, Saudi Arabia
 
