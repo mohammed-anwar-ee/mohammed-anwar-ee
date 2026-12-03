@@ -15,6 +15,7 @@ Final-year **Electrical Engineering** student at Prince Sattam Bin Abdulaziz Uni
 | Project | Area | Tools |
 | --- | --- | --- |
 | [Autonomous Tracking Drone](https://github.com/mohammed-anwar-ee/autonomous-tracking-drone) (team senior project) | Embedded / Control / Vision | STM32 (C), Jetson Orin Nano, YOLOv8, Python |
+| [Emotion-Sequence Behavioral Detection](https://github.com/mohammed-anwar-ee/behavioral-security-detection) | Embedded AI / Vision | Raspberry Pi 5, Arduino, PIC16F877A, ESP32, Python |
 | [Dual-Band Metasurface Perfect Absorber](https://github.com/mohammed-anwar-ee/metasurface-perfect-absorber) | RF & Microwave | CST Studio Suite |
 | [Microstrip Line Substrate Study](https://github.com/mohammed-anwar-ee/microstrip-line-substrate-study) | RF & Microwave | CST Studio Suite |
 | [ESP32-CAM Live Object Detection](https://github.com/mohammed-anwar-ee/esp32-cam-object-detection) | Embedded / Vision | ESP32, C++, Roboflow |
@@ -26,7 +27,6 @@ Final-year **Electrical Engineering** student at Prince Sattam Bin Abdulaziz Uni
 
 - **Validity-aware mmWave radar for pilgrim zones** (research, Hajj Conference 2026): FMCW/TDM-MIMO, analytical modeling
 - **Drone flight controller PCB & HIL model** (industry, Four Axis): KiCad, MATLAB/Simulink
-- **Face recognition, tracking & emotion analysis**: Python, OpenCV, Raspberry Pi
 - **Power systems & electrical design**: MATLAB/Simulink, AutoCAD
 
 
