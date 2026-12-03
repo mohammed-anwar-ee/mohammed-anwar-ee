@@ -19,6 +19,7 @@ Final-year **Electrical Engineering** student at Prince Sattam Bin Abdulaziz Uni
 | [Dual-Band Metasurface Perfect Absorber](https://github.com/mohammed-anwar-ee/metasurface-perfect-absorber) | RF & Microwave | CST Studio Suite |
 | [Microstrip Line Substrate Study](https://github.com/mohammed-anwar-ee/microstrip-line-substrate-study) | RF & Microwave | CST Studio Suite |
 | [ESP32-CAM Live Object Detection](https://github.com/mohammed-anwar-ee/esp32-cam-object-detection) | Embedded / Vision | ESP32, C++, Roboflow |
+| [EV Planner Pro + AI Assistant](https://github.com/mohammed-anwar-ee/ev-planner-pro) | Full-stack / Mobility | Python, Flask, OSRM, local LLM |
 | [EV Route Planner](https://github.com/mohammed-anwar-ee/ev-route-planner) | Software / Mobility | Python, Folium, OSRM |
 
 
