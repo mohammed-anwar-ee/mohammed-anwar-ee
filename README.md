@@ -1,7 +1,7 @@
 # Hi, I'm Mohammed Anwar 👋
 
 
-Final-year **Electrical Engineering** student at Prince Sattam Bin Abdulaziz University (GPA 4.92/5.00, First-Class Honors), working across **wireless communications, mmWave radar, RF & microwave design, embedded systems, and computer vision**.
+Final-year **Electrical Engineering** student at Prince Sattam Bin Abdulaziz University (GPA 4.98/5.00, First-Class Honors), working across **wireless communications, mmWave radar, RF & microwave design, embedded systems, and computer vision**.
 
 
 - 📡 First author of a millimeter-wave radar paper presented at the **Hajj Conference & Exhibition 2026**
